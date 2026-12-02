@@ -100,7 +100,7 @@ The system is two materials in tension. Bone paper is the human record; ink is t
 - Display and brush lettering ship as vector outlines inside the SVG, so the hero renders without webfonts.
 - Ledger rows use authored diamond seals instead of numbered bullets.
 - The contribution-like matrix is explicitly labeled a synthetic motif.
-- Every README section opens with the same 1200x26 seal rule.
+- Every README section opens with the same 1200x26 seal rule, except Missions · Projects, which opens with the 1200x240 Domain Shrine Band.
 
 **Explicit rejections:** character portraits or cosplay, stock anime screenshots, translucent glass panels, neon cyberpunk, gradient text, and invented metrics.
 
@@ -156,11 +156,21 @@ A two-material palette of bone paper and ink, cut by one seal crimson, with a si
 
 The hero is a 1200x460 plate: a 672px bone-paper ofuda on the left and a 412px ink instrument plate on the right, separated by a 28px gutter. Paper padding is 48px. Three ledger rows step down at 28px intervals; the hanko sits at the paper's lower right. The plate holds a 15x7 matrix of 18px cells with 4px gaps, a rule, two instrument readouts, and a half-dial.
 
-The README below the hero is a single vertical stack. Every section is announced by a 1200x26 seal rule and set in GitHub's own 100% content grid. Responsive behavior belongs to two layers: the hero scales as one image (about 390x150 at phone width) while its 64/27/15px type scales proportionally, and the section tables reflow with GitHub's renderer.
+The README below the hero is a single vertical stack. Every section is announced by a 1200x26 seal rule and set in GitHub's own 100% content grid; Missions · Projects instead opens with the 1200x240 Domain Shrine Band. Responsive behavior belongs to two layers: the hero scales as one image (about 390x150 at phone width) while its 64/27/15px type scales proportionally, the shrine band scales as one image (about 390x78 at phone width) while its linework thins proportionally, and the section tables reflow with GitHub's renderer.
 
 ## Elevation & Depth
 
 No drop shadows. Depth comes from material contrast: bone paper against ink ground, the plate's lighter border, a low-opacity crimson glow behind the hero, and the hanko's -7-degree rotation that reads as a physical stamp. The system is flat by default.
+
+## Motion
+
+Motion is confined to the Domain Shrine Band. It is declarative CSS inside `shrine.svg`, so the band keeps working as a GitHub-readme image with no scripts.
+
+- **Focal moment:** the domain expands once on load. The seal ring draws, the torii corridor steps in from the outer gate to the inner gate, the shrine tiers rise, and the crimson core lights.
+- **Ambient:** after the entrance, the core breathes on a 4.4s cycle, embers drift upward, and a single cleave glint crosses the shrine every 9s. Every loop stays inside the band and is slow enough to read as atmosphere, not notification.
+- **Feedback and continuity:** none needed; the surface is static and carries no interactive controls.
+- **Budget:** one bounded Gaussian blur for the background glow, transforms and opacity only, no layout-driving properties, no external assets.
+- **Reduced motion:** the README wraps the band in `<picture>` and serves `shrine-static.svg` when `prefers-reduced-motion: reduce` matches. The static variant is the composed final frame: ring drawn, corridor and shrine assembled, ember flecks held still, no cleave glint. Chromium does not forward the preference into an SVG loaded as an image, so the HTML-level switch is the reliable path; the in-file media query stays as a best-effort for engines that do.
 
 ## Shapes
 
@@ -186,8 +196,11 @@ A 15x7 grid on a five-step crimson ramp, with an intensity legend and a "SYNTHET
 ### Instrument Readout
 A mono label above a bone value; the active state adds a cyan dot with a low-opacity halo. The half-dial is an instrument gesture, not a progress meter.
 
+### Domain Shrine Band
+A self-contained 1200x240 animated SVG, `assets/shrine.svg`, that opens Missions · Projects. Receding bone-hairline torii gates frame a tiered ink shrine with crimson roof ridges, a solid crimson domain ring with a dashed blood inner ring, hanging ofuda strips, and a crimson core. All motion is declarative CSS inside the file; there are no fonts, images, or scripts. The entrance assembles the corridor and shrine, then settles into a slow core pulse, drifting embers, and an occasional cleave glint. A sibling `assets/shrine-static.svg` holds the composed final frame, and the README serves it through `<picture>` for reduced-motion visitors.
+
 ### Rule Divider
-A transparent 1200x26 SVG with a crimson seal and a hairline that fades across the width. It opens every README section.
+A transparent 1200x26 SVG with a crimson seal and a hairline that fades across the width. It opens every README section except Missions · Projects.
 
 ### Link Seals
 shields.io badges: the Portfolio seal is crimson with bone logo; all others are ink with crimson logo. Badge text stays platform white.

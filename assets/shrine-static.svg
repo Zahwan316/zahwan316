@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Malevolent Shrine: a crimson domain ring and receding torii gates frame a tiered ink shrine, with ember flecks and a crimson core.">
+  <title>Domain Expansion — Malevolent Shrine (static)</title>
+  <defs>
+    <pattern id="shrine-grain" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#1C1715"/>
+    </pattern>
+    <filter id="shrine-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <clipPath id="shrine-band"><rect width="1200" height="240"/></clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .ring-a { stroke-dasharray: 541; stroke-dashoffset: 0; }
+    .glow { opacity: .12; }
+    .frame-1 { opacity: .28; }
+    .frame-2 { opacity: .46; }
+    .frame-3 { opacity: .66; }
+    .ember { opacity: .45; }
+    .slash { opacity: 0; }
+  ]]></style>
+
+  <g clip-path="url(#shrine-band)">
+    <rect width="1200" height="240" fill="#0B0B0D"/>
+    <rect width="1200" height="240" fill="url(#shrine-grain)" opacity=".5"/>
+    <circle class="glow" cx="600" cy="146" r="150" fill="#C8102E" filter="url(#shrine-soft)"/>
+
+    <circle class="ring-a" cx="600" cy="132" r="86" fill="none" stroke="#C8102E" stroke-width="2.2" opacity=".8"/>
+    <circle class="ring-b" cx="600" cy="132" r="75" fill="none" stroke="#7A0C16" stroke-width="1.2" stroke-dasharray="3 14" opacity=".55"/>
+
+    <g class="frame frame-1" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 196 58 C 330 72 870 72 1004 58"/>
+      <path d="M 222 66 V 202"/>
+      <path d="M 978 66 V 202"/>
+      <path d="M 210 202 H 236"/>
+      <path d="M 964 202 H 990"/>
+      <path d="M 246 92 H 954" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="frame frame-2" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 330 92 C 430 104 770 104 870 92"/>
+      <path d="M 352 100 V 204"/>
+      <path d="M 848 100 V 204"/>
+      <path d="M 340 204 H 364"/>
+      <path d="M 836 204 H 860"/>
+      <path d="M 374 122 H 826" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="frame frame-3" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 440 126 C 510 136 690 136 760 126"/>
+      <path d="M 460 134 V 206"/>
+      <path d="M 740 134 V 206"/>
+      <path d="M 448 206 H 472"/>
+      <path d="M 728 206 H 752"/>
+      <path d="M 478 154 H 722" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="ofuda" stroke="#C8102E">
+      <rect x="292" y="66" width="16" height="34" rx="1" fill="#EDE6D6" stroke="#D9CFB9" stroke-width="1"/>
+      <path d="M 300 74 V 90" stroke-width="1.2"/>
+      <path d="M 296 78 L 300 82 L 304 78" stroke-width=".8" fill="none"/>
+    </g>
+    <g class="ofuda ofuda-r" stroke="#C8102E">
+      <rect x="892" y="66" width="16" height="34" rx="1" fill="#EDE6D6" stroke="#D9CFB9" stroke-width="1"/>
+      <path d="M 900 74 V 90" stroke-width="1.2"/>
+      <path d="M 896 78 L 900 82 L 904 78" stroke-width=".8" fill="none"/>
+    </g>
+
+    <g stroke="#EDE6D6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g class="rise">
+        <path d="M 600 84 V 102"/>
+        <path d="M 592 94 H 608"/>
+        <path d="M 596 88 L 600 84 L 604 88 L 600 92 Z" fill="#C8102E" stroke="none"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 530 112 C 552 100 648 100 670 112 L 656 120 L 544 120 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 530 112 C 552 100 648 100 670 112" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 530 112 C 522 114 516 110 512 104" stroke-width="1.4"/>
+        <path d="M 670 112 C 678 114 684 110 688 104" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 512 134 C 542 120 658 120 688 134 L 672 142 L 528 142 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 512 134 C 542 120 658 120 688 134" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 512 134 C 504 136 498 132 494 126" stroke-width="1.4"/>
+        <path d="M 688 134 C 696 136 702 132 706 126" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 494 160 C 530 144 670 144 706 160 L 688 168 L 512 168 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 494 160 C 530 144 670 144 706 160" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 494 160 C 486 162 480 158 476 152" stroke-width="1.4"/>
+        <path d="M 706 160 C 714 162 720 158 724 152" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 536 168 H 664 V 196 H 536 Z" fill="#0B0B0D" stroke-width="1.2"/>
+        <path d="M 548 168 V 196" stroke-width=".8" opacity=".5"/>
+        <path d="M 652 168 V 196" stroke-width=".8" opacity=".5"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 580 196 V 174 H 620 V 196 Z" fill="#2A0A0E" stroke="#C8102E" stroke-width="1.3"/>
+        <rect class="door-glow" x="586" y="174" width="28" height="22" fill="#C8102E" opacity=".18"/>
+        <rect class="core" x="591" y="178" width="18" height="18" rx="1" fill="#C8102E"/>
+      </g>
+
+      <g class="rise">
+        <path d="M 500 196 H 700" stroke-width="1.6"/>
+        <path d="M 516 201 H 684" stroke-width="1.1" opacity=".7"/>
+        <path d="M 534 206 H 666" stroke-width=".9" opacity=".5"/>
+      </g>
+    </g>
+
+    <path class="slash" d="M 372 78 L 828 198" stroke="#C8102E" stroke-width="2" stroke-linecap="round"/>
+    <path class="slash slash-2" d="M 828 78 L 372 198" stroke="#C8102E" stroke-width="1.4" stroke-linecap="round"/>
+
+    <g fill="#C8102E">
+      <circle class="ember" cx="452" cy="178" r="1.6"/>
+      <circle class="ember" cx="512" cy="188" r="1.2"/>
+      <circle class="ember" cx="566" cy="184" r="1.8"/>
+      <circle class="ember" cx="634" cy="186" r="1.4"/>
+      <circle class="ember" cx="688" cy="180" r="1.7"/>
+      <circle class="ember" cx="748" cy="188" r="1.2"/>
+      <circle class="ember" cx="600" cy="190" r="1.1"/>
+      <circle class="ember" cx="408" cy="184" r="1.3"/>
+      <circle class="ember" cx="792" cy="182" r="1.4"/>
+    </g>
+
+    <line x1="0" y1="18" x2="1200" y2="18" stroke="#C8102E" stroke-width="1" opacity=".35"/>
+    <rect x="14" y="10" width="16" height="16" rx="2" fill="#C8102E"/>
+    <path d="M 22 13.5 L 25.5 18 L 22 22.5 L 18.5 18 Z" fill="#EDE6D6"/>
+    <text x="42" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#8C8375">DOMAIN EXPANSION</text>
+    <text x="1158" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#8C8375">MALEVOLENT SHRINE</text>
+
+    <line x1="0" y1="228" x2="1200" y2="228" stroke="#C8102E" stroke-width="1" opacity=".25"/>
+    <text x="42" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#8C8375">THE WORK FIELD</text>
+    <text x="1158" y="220" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#8C8375">DOMAIN · SEALED</text>
+  </g>
+</svg>

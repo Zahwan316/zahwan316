@@ -109,7 +109,12 @@
 ![Unity](https://img.shields.io/badge/Unity-0B0B0D?style=flat-square&logo=unity&logoColor=C8102E)
 ![WordPress](https://img.shields.io/badge/WordPress-0B0B0D?style=flat-square&logo=wordpress&logoColor=C8102E)
 
-<img src="./assets/rule.svg" width="100%" alt="" />
+<div align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="./assets/shrine-static.svg" />
+    <img src="./assets/shrine.svg" width="100%" alt="Malevolent Shrine: a crimson domain ring and receding torii gates frame a tiered ink shrine, with rising embers and a slow domain pulse." />
+  </picture>
+</div>
 
 ## Missions · Projects
 

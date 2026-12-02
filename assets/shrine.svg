@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" role="img" aria-label="Animated Malevolent Shrine: a crimson domain ring and receding torii gates frame a tiered ink shrine, with rising embers and a slow domain pulse.">
+  <title>Domain Expansion — Malevolent Shrine</title>
+  <defs>
+    <pattern id="shrine-grain" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#1C1715"/>
+    </pattern>
+    <filter id="shrine-soft" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="20"/>
+    </filter>
+    <clipPath id="shrine-band"><rect width="1200" height="240"/></clipPath>
+  </defs>
+
+  <style><![CDATA[
+    .ring-a {
+      stroke-dasharray: 541;
+      stroke-dashoffset: 0;
+      animation: drawRing 1.9s cubic-bezier(.16,1,.3,1) .15s both;
+    }
+    .ring-b {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: spinRev 90s linear infinite;
+    }
+    .glow { opacity: .12; animation: glowPulse 7s ease-in-out 1.4s infinite alternate both; }
+    .frame-1 { opacity: .28; animation: frameIn1 .9s cubic-bezier(.16,1,.3,1) both; }
+    .frame-2 { opacity: .46; animation: frameIn2 .9s cubic-bezier(.16,1,.3,1) .15s both; }
+    .frame-3 { opacity: .66; animation: frameIn3 .9s cubic-bezier(.16,1,.3,1) .3s both; }
+    .rise { animation: rise .75s cubic-bezier(.16,1,.3,1) both; }
+    .core {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: corePulse 4.4s ease-in-out 1.3s infinite both;
+    }
+    .door-glow { animation: doorPulse 4.4s ease-in-out 1.3s infinite both; }
+    .ember { opacity: .45; animation: emberRise 6.5s linear 1.5s infinite both; }
+    .slash {
+      stroke-dasharray: 520;
+      stroke-dashoffset: 520;
+      opacity: 0;
+      animation: slash 9s cubic-bezier(.4,0,.2,1) 2.6s infinite;
+    }
+    .slash-2 { animation-delay: 5.8s; }
+    .ofuda {
+      transform-box: fill-box;
+      transform-origin: top center;
+      animation: sway 5.5s ease-in-out infinite alternate both;
+    }
+    .ofuda-r { animation-delay: .8s; }
+
+    @keyframes drawRing { from { stroke-dashoffset: 541; } to { stroke-dashoffset: 0; } }
+    @keyframes spinRev { to { transform: rotate(-360deg); } }
+    @keyframes glowPulse { from { opacity: .08; } to { opacity: .17; } }
+    @keyframes frameIn1 { from { opacity: 0; transform: translateY(12px); } to { opacity: .28; transform: translateY(0); } }
+    @keyframes frameIn2 { from { opacity: 0; transform: translateY(12px); } to { opacity: .46; transform: translateY(0); } }
+    @keyframes frameIn3 { from { opacity: 0; transform: translateY(12px); } to { opacity: .66; transform: translateY(0); } }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    @keyframes corePulse { 0%, 100% { transform: scale(.9); opacity: .75; } 50% { transform: scale(1.08); opacity: 1; } }
+    @keyframes doorPulse { 0%, 100% { opacity: .1; } 50% { opacity: .28; } }
+    @keyframes emberRise { 0% { opacity: 0; transform: translateY(0); } 12% { opacity: .8; } 80% { opacity: .35; } 100% { opacity: 0; transform: translateY(-96px); } }
+    @keyframes slash { 0%, 62% { stroke-dashoffset: 520; opacity: 0; } 64% { opacity: .85; } 76% { stroke-dashoffset: 0; opacity: .85; } 86%, 100% { stroke-dashoffset: 0; opacity: 0; } }
+    @keyframes sway { from { transform: rotate(-2.2deg); } to { transform: rotate(2.2deg); } }
+
+    @media (prefers-reduced-motion: reduce) {
+      .ring-a, .ring-b, .glow, .frame, .rise, .core, .door-glow, .ember, .slash, .ofuda { animation: none !important; }
+      .slash { opacity: 0 !important; }
+    }
+  ]]></style>
+
+  <g clip-path="url(#shrine-band)">
+    <rect width="1200" height="240" fill="#0B0B0D"/>
+    <rect width="1200" height="240" fill="url(#shrine-grain)" opacity=".5"/>
+    <circle class="glow" cx="600" cy="146" r="150" fill="#C8102E" filter="url(#shrine-soft)"/>
+
+    <circle class="ring-a" cx="600" cy="132" r="86" fill="none" stroke="#C8102E" stroke-width="2.2" opacity=".8"/>
+    <circle class="ring-b" cx="600" cy="132" r="75" fill="none" stroke="#7A0C16" stroke-width="1.2" stroke-dasharray="3 14" opacity=".55"/>
+
+    <g class="frame frame-1" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 196 58 C 330 72 870 72 1004 58"/>
+      <path d="M 222 66 V 202"/>
+      <path d="M 978 66 V 202"/>
+      <path d="M 210 202 H 236"/>
+      <path d="M 964 202 H 990"/>
+      <path d="M 246 92 H 954" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="frame frame-2" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 330 92 C 430 104 770 104 870 92"/>
+      <path d="M 352 100 V 204"/>
+      <path d="M 848 100 V 204"/>
+      <path d="M 340 204 H 364"/>
+      <path d="M 836 204 H 860"/>
+      <path d="M 374 122 H 826" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="frame frame-3" stroke="#EDE6D6" stroke-width="1.4" fill="none" stroke-linecap="round">
+      <path d="M 440 126 C 510 136 690 136 760 126"/>
+      <path d="M 460 134 V 206"/>
+      <path d="M 740 134 V 206"/>
+      <path d="M 448 206 H 472"/>
+      <path d="M 728 206 H 752"/>
+      <path d="M 478 154 H 722" stroke-width="1" opacity=".8"/>
+    </g>
+
+    <g class="ofuda" stroke="#C8102E">
+      <rect x="292" y="66" width="16" height="34" rx="1" fill="#EDE6D6" stroke="#D9CFB9" stroke-width="1"/>
+      <path d="M 300 74 V 90" stroke-width="1.2"/>
+      <path d="M 296 78 L 300 82 L 304 78" stroke-width=".8" fill="none"/>
+    </g>
+    <g class="ofuda ofuda-r" stroke="#C8102E">
+      <rect x="892" y="66" width="16" height="34" rx="1" fill="#EDE6D6" stroke="#D9CFB9" stroke-width="1"/>
+      <path d="M 900 74 V 90" stroke-width="1.2"/>
+      <path d="M 896 78 L 900 82 L 904 78" stroke-width=".8" fill="none"/>
+    </g>
+
+    <g stroke="#EDE6D6" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <g class="rise" style="animation-delay:.55s">
+        <path d="M 600 84 V 102"/>
+        <path d="M 592 94 H 608"/>
+        <path d="M 596 88 L 600 84 L 604 88 L 600 92 Z" fill="#C8102E" stroke="none"/>
+      </g>
+
+      <g class="rise" style="animation-delay:.65s">
+        <path d="M 530 112 C 552 100 648 100 670 112 L 656 120 L 544 120 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 530 112 C 552 100 648 100 670 112" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 530 112 C 522 114 516 110 512 104" stroke-width="1.4"/>
+        <path d="M 670 112 C 678 114 684 110 688 104" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise" style="animation-delay:.8s">
+        <path d="M 512 134 C 542 120 658 120 688 134 L 672 142 L 528 142 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 512 134 C 542 120 658 120 688 134" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 512 134 C 504 136 498 132 494 126" stroke-width="1.4"/>
+        <path d="M 688 134 C 696 136 702 132 706 126" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise" style="animation-delay:.95s">
+        <path d="M 494 160 C 530 144 670 144 706 160 L 688 168 L 512 168 Z" fill="#0B0B0D" stroke-width="1.4"/>
+        <path d="M 494 160 C 530 144 670 144 706 160" stroke="#C8102E" stroke-width="1.8"/>
+        <path d="M 494 160 C 486 162 480 158 476 152" stroke-width="1.4"/>
+        <path d="M 706 160 C 714 162 720 158 724 152" stroke-width="1.4"/>
+      </g>
+
+      <g class="rise" style="animation-delay:1.05s">
+        <path d="M 536 168 H 664 V 196 H 536 Z" fill="#0B0B0D" stroke-width="1.2"/>
+        <path d="M 548 168 V 196" stroke-width=".8" opacity=".5"/>
+        <path d="M 652 168 V 196" stroke-width=".8" opacity=".5"/>
+      </g>
+
+      <g class="rise" style="animation-delay:1.15s">
+        <path d="M 580 196 V 174 H 620 V 196 Z" fill="#2A0A0E" stroke="#C8102E" stroke-width="1.3"/>
+        <rect class="door-glow" x="586" y="174" width="28" height="22" fill="#C8102E" opacity=".18"/>
+        <rect class="core" x="591" y="178" width="18" height="18" rx="1" fill="#C8102E"/>
+      </g>
+
+      <g class="rise" style="animation-delay:1.25s">
+        <path d="M 500 196 H 700" stroke-width="1.6"/>
+        <path d="M 516 201 H 684" stroke-width="1.1" opacity=".7"/>
+        <path d="M 534 206 H 666" stroke-width=".9" opacity=".5"/>
+      </g>
+    </g>
+
+    <path class="slash" d="M 372 78 L 828 198" stroke="#C8102E" stroke-width="2" stroke-linecap="round"/>
+    <path class="slash slash-2" d="M 828 78 L 372 198" stroke="#C8102E" stroke-width="1.4" stroke-linecap="round"/>
+
+    <g fill="#C8102E">
+      <circle class="ember" cx="452" cy="178" r="1.6" style="animation-delay:1.6s; animation-duration:6.2s"/>
+      <circle class="ember" cx="512" cy="188" r="1.2" style="animation-delay:2.4s; animation-duration:7.4s"/>
+      <circle class="ember" cx="566" cy="184" r="1.8" style="animation-delay:3.1s; animation-duration:5.8s"/>
+      <circle class="ember" cx="634" cy="186" r="1.4" style="animation-delay:1.9s; animation-duration:8s"/>
+      <circle class="ember" cx="688" cy="180" r="1.7" style="animation-delay:2.8s; animation-duration:6.6s"/>
+      <circle class="ember" cx="748" cy="188" r="1.2" style="animation-delay:3.6s; animation-duration:7.1s"/>
+      <circle class="ember" cx="600" cy="190" r="1.1" style="animation-delay:4.2s; animation-duration:6.9s"/>
+      <circle class="ember" cx="408" cy="184" r="1.3" style="animation-delay:4.6s; animation-duration:7.8s"/>
+      <circle class="ember" cx="792" cy="182" r="1.4" style="animation-delay:5.1s; animation-duration:6.4s"/>
+    </g>
+
+    <line x1="0" y1="18" x2="1200" y2="18" stroke="#C8102E" stroke-width="1" opacity=".35"/>
+    <rect x="14" y="10" width="16" height="16" rx="2" fill="#C8102E"/>
+    <path d="M 22 13.5 L 25.5 18 L 22 22.5 L 18.5 18 Z" fill="#EDE6D6"/>
+    <text x="42" y="29" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#8C8375">DOMAIN EXPANSION</text>
+    <text x="1158" y="29" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5" letter-spacing="2" fill="#8C8375">MALEVOLENT SHRINE</text>
+
+    <line x1="0" y1="228" x2="1200" y2="228" stroke="#C8102E" stroke-width="1" opacity=".25"/>
+    <text x="42" y="220" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#8C8375">THE WORK FIELD</text>
+    <text x="1158" y="220" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1.8" fill="#8C8375">DOMAIN · SEALED</text>
+  </g>
+</svg>
