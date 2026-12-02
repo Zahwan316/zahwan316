@@ -1,44 +1,46 @@
 <div align="center">
-  <img src="./assets/hero.svg" width="100%" alt="Muhammad Zahwan Sidqi — Fullstack Web Developer" />
+  <img src="./assets/hero.svg" width="100%" alt="Muhammad Zahwan Sidqi — Fullstack Web Developer. A sealed sorcerer's ledger: name written on a hanging ofuda talisman with crimson seals, beside a cursed seal matrix and ledger readouts." />
 </div>
 
 <div align="center">
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0B0F14?style=for-the-badge&logo=vercel&logoColor=39D353)](https://zahwan-portfolio.vercel.app/)
-[![Download CV](https://img.shields.io/badge/Download_CV-0B0F14?style=for-the-badge&logo=adobeacrobatreader&logoColor=39D353)](https://zahwan-portfolio.vercel.app/file/myCV.pdf)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0F14?style=for-the-badge&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/muhammad-zahwan-sidqi-98616327a/)
-[![GitHub](https://img.shields.io/badge/GitHub-0B0F14?style=for-the-badge&logo=github&logoColor=39D353)](https://github.com/Zahwan316)
-[![Email](https://img.shields.io/badge/Email-0B0F14?style=for-the-badge&logo=gmail&logoColor=39D353)](mailto:thewanes316@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-C8102E?style=for-the-badge&logo=vercel&logoColor=EDE6D6)](https://zahwan-portfolio.vercel.app/)
+[![Download CV](https://img.shields.io/badge/Download_CV-0B0B0D?style=for-the-badge&logo=adobeacrobatreader&logoColor=C8102E)](https://zahwan-portfolio.vercel.app/file/myCV.pdf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0B0B0D?style=for-the-badge&logo=linkedin&logoColor=C8102E)](https://www.linkedin.com/in/muhammad-zahwan-sidqi-98616327a/)
+[![GitHub](https://img.shields.io/badge/GitHub-0B0B0D?style=for-the-badge&logo=github&logoColor=C8102E)](https://github.com/Zahwan316)
+[![Email](https://img.shields.io/badge/Email-0B0B0D?style=for-the-badge&logo=gmail&logoColor=C8102E)](mailto:thewanes316@gmail.com)
 
 </div>
 
-## Dashboard
+<img src="./assets/rule.svg" width="100%" alt="" />
+
+## Cursed Ledger · Dashboard
 
 <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
   <tr>
     <td colspan="2" align="center" valign="top">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zahwan316&bg_color=0B0F14&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=1F2630&hide_border=true" alt="Zahwan's GitHub profile summary" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Zahwan316&bg_color=0B0B0D&title_color=C8102E&text_color=EDE6D6&icon_color=C8102E&border_color=2A2320&hide_border=true" alt="Zahwan's GitHub profile summary" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zahwan316&bg_color=0B0F14&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=1F2630&hide_border=true" alt="GitHub stats: stars, commits, pull requests, issues" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Zahwan316&bg_color=0B0B0D&title_color=C8102E&text_color=EDE6D6&icon_color=C8102E&border_color=2A2320&hide_border=true" alt="GitHub stats: stars, commits, pull requests, issues" />
     </td>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Zahwan316&utcOffset=7&bg_color=0B0F14&title_color=39D353&text_color=C9D1D9&icon_color=39D353&border_color=1F2630&hide_border=true" alt="Productive time by hour" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Zahwan316&utcOffset=7&bg_color=0B0B0D&title_color=C8102E&text_color=EDE6D6&icon_color=C8102E&border_color=2A2320&hide_border=true" alt="Productive time by hour" />
     </td>
   </tr>
   <tr>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zahwan316&bg_color=0B0F14&title_color=39D353&text_color=C9D1D9&border_color=1F2630&hide_border=true" alt="Repositories per language" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Zahwan316&bg_color=0B0B0D&title_color=C8102E&text_color=EDE6D6&border_color=2A2320&hide_border=true" alt="Repositories per language" />
     </td>
     <td width="50%" align="center" valign="top">
-      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zahwan316&bg_color=0B0F14&title_color=39D353&text_color=C9D1D9&border_color=1F2630&hide_border=true" alt="Most committed language" />
+      <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Zahwan316&bg_color=0B0B0D&title_color=C8102E&text_color=EDE6D6&border_color=2A2320&hide_border=true" alt="Most committed language" />
     </td>
   </tr>
   <tr>
     <td colspan="2" align="center" valign="top">
-      <img width="100%" src="https://streak-stats.demolab.com?user=Zahwan316&hide_border=true&background=0B0F14&border=1F2630&stroke=39D353&ring=39D353&fire=39D353&currStreakNum=39D353&sideNums=39D353&currStreakLabel=39D353&sideLabels=8B949E&dates=6E7F8F&excludeDaysLabel=8B949E" alt="GitHub contribution streak" />
+      <img width="100%" src="https://streak-stats.demolab.com?user=Zahwan316&hide_border=true&background=0B0B0D&border=2A2320&stroke=C8102E&ring=C8102E&fire=C8102E&currStreakNum=EDE6D6&sideNums=EDE6D6&currStreakLabel=C8102E&sideLabels=8C8375&dates=8C8375&excludeDaysLabel=8C8375" alt="GitHub contribution streak" />
     </td>
   </tr>
   <tr>
@@ -52,7 +54,9 @@
   </tr>
 </table>
 
-## About
+<img src="./assets/rule.svg" width="100%" alt="" />
+
+## Sorcerer Record · About
 
 <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
   <tr>
@@ -72,38 +76,42 @@
   </tr>
 </table>
 
-## Stack
+<img src="./assets/rule.svg" width="100%" alt="" />
+
+## Cursed Techniques · Stack
 
 **Frontend**<br />
-![JavaScript](https://img.shields.io/badge/JavaScript-0B0F14?style=flat-square&logo=javascript&logoColor=39D353)
-![TypeScript](https://img.shields.io/badge/TypeScript-0B0F14?style=flat-square&logo=typescript&logoColor=39D353)
-![React](https://img.shields.io/badge/React-0B0F14?style=flat-square&logo=react&logoColor=39D353)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B0F14?style=flat-square&logo=tailwindcss&logoColor=39D353)
-![Bootstrap](https://img.shields.io/badge/Bootstrap-0B0F14?style=flat-square&logo=bootstrap&logoColor=39D353)
-![HTML5](https://img.shields.io/badge/HTML5-0B0F14?style=flat-square&logo=html5&logoColor=39D353)
-![CSS3](https://img.shields.io/badge/CSS3-0B0F14?style=flat-square&logo=css3&logoColor=39D353)
+![JavaScript](https://img.shields.io/badge/JavaScript-0B0B0D?style=flat-square&logo=javascript&logoColor=C8102E)
+![TypeScript](https://img.shields.io/badge/TypeScript-0B0B0D?style=flat-square&logo=typescript&logoColor=C8102E)
+![React](https://img.shields.io/badge/React-0B0B0D?style=flat-square&logo=react&logoColor=C8102E)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-0B0B0D?style=flat-square&logo=tailwindcss&logoColor=C8102E)
+![Bootstrap](https://img.shields.io/badge/Bootstrap-0B0B0D?style=flat-square&logo=bootstrap&logoColor=C8102E)
+![HTML5](https://img.shields.io/badge/HTML5-0B0B0D?style=flat-square&logo=html5&logoColor=C8102E)
+![CSS3](https://img.shields.io/badge/CSS3-0B0B0D?style=flat-square&logo=css3&logoColor=C8102E)
 
 **Backend**<br />
-![Node.js](https://img.shields.io/badge/Node.js-0B0F14?style=flat-square&logo=nodedotjs&logoColor=39D353)
-![Express.js](https://img.shields.io/badge/Express.js-0B0F14?style=flat-square&logo=express&logoColor=39D353)
-![PHP](https://img.shields.io/badge/PHP-0B0F14?style=flat-square&logo=php&logoColor=39D353)
-![Laravel](https://img.shields.io/badge/Laravel-0B0F14?style=flat-square&logo=laravel&logoColor=39D353)
+![Node.js](https://img.shields.io/badge/Node.js-0B0B0D?style=flat-square&logo=nodedotjs&logoColor=C8102E)
+![Express.js](https://img.shields.io/badge/Express.js-0B0B0D?style=flat-square&logo=express&logoColor=C8102E)
+![PHP](https://img.shields.io/badge/PHP-0B0B0D?style=flat-square&logo=php&logoColor=C8102E)
+![Laravel](https://img.shields.io/badge/Laravel-0B0B0D?style=flat-square&logo=laravel&logoColor=C8102E)
 
 **Data**<br />
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0F14?style=flat-square&logo=postgresql&logoColor=39D353)
-![MySQL](https://img.shields.io/badge/MySQL-0B0F14?style=flat-square&logo=mysql&logoColor=39D353)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0B0B0D?style=flat-square&logo=postgresql&logoColor=C8102E)
+![MySQL](https://img.shields.io/badge/MySQL-0B0B0D?style=flat-square&logo=mysql&logoColor=C8102E)
 
 **State and tooling**<br />
-![Zustand](https://img.shields.io/badge/Zustand-0B0F14?style=flat-square&logoColor=39D353)
-![Vite](https://img.shields.io/badge/Vite-0B0F14?style=flat-square&logo=vite&logoColor=39D353)
-![Git](https://img.shields.io/badge/Git-0B0F14?style=flat-square&logo=git&logoColor=39D353)
+![Zustand](https://img.shields.io/badge/Zustand-0B0B0D?style=flat-square&logoColor=C8102E)
+![Vite](https://img.shields.io/badge/Vite-0B0B0D?style=flat-square&logo=vite&logoColor=C8102E)
+![Git](https://img.shields.io/badge/Git-0B0B0D?style=flat-square&logo=git&logoColor=C8102E)
 
 **Also worked with**<br />
-![C#](https://img.shields.io/badge/C%23-0B0F14?style=flat-square&logo=csharp&logoColor=39D353)
-![Unity](https://img.shields.io/badge/Unity-0B0F14?style=flat-square&logo=unity&logoColor=39D353)
-![WordPress](https://img.shields.io/badge/WordPress-0B0F14?style=flat-square&logo=wordpress&logoColor=39D353)
+![C#](https://img.shields.io/badge/C%23-0B0B0D?style=flat-square&logo=csharp&logoColor=C8102E)
+![Unity](https://img.shields.io/badge/Unity-0B0B0D?style=flat-square&logo=unity&logoColor=C8102E)
+![WordPress](https://img.shields.io/badge/WordPress-0B0B0D?style=flat-square&logo=wordpress&logoColor=C8102E)
 
-## Projects
+<img src="./assets/rule.svg" width="100%" alt="" />
+
+## Missions · Projects
 
 <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
   <tr>
@@ -146,7 +154,9 @@
 
 More work is listed on [my portfolio](https://zahwan-portfolio.vercel.app/).
 
-## Experience
+<img src="./assets/rule.svg" width="100%" alt="" />
+
+## Field Record · Experience
 
 <table width="100%" cellpadding="0" cellspacing="0" role="presentation">
   <tr>
@@ -165,9 +175,11 @@ More work is listed on [my portfolio](https://zahwan-portfolio.vercel.app/).
   </tr>
 </table>
 
-## Contact
+<img src="./assets/rule.svg" width="100%" alt="" />
 
-[![Email](https://img.shields.io/badge/thewanes316@gmail.com-0B0F14?style=flat-square&logo=gmail&logoColor=39D353)](mailto:thewanes316@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/muhammad--zahwan--sidqi-0B0F14?style=flat-square&logo=linkedin&logoColor=39D353)](https://www.linkedin.com/in/muhammad-zahwan-sidqi-98616327a/)
-[![Instagram](https://img.shields.io/badge/@skyl__48-0B0F14?style=flat-square&logo=instagram&logoColor=39D353)](https://www.instagram.com/skyl_48/)
-[![Portfolio](https://img.shields.io/badge/zahwan--portfolio.vercel.app-0B0F14?style=flat-square&logo=vercel&logoColor=39D353)](https://zahwan-portfolio.vercel.app/)
+## Summoning · Contact
+
+[![Email](https://img.shields.io/badge/thewanes316@gmail.com-0B0B0D?style=flat-square&logo=gmail&logoColor=C8102E)](mailto:thewanes316@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/muhammad--zahwan--sidqi-0B0B0D?style=flat-square&logo=linkedin&logoColor=C8102E)](https://www.linkedin.com/in/muhammad-zahwan-sidqi-98616327a/)
+[![Instagram](https://img.shields.io/badge/@skyl__48-0B0B0D?style=flat-square&logo=instagram&logoColor=C8102E)](https://www.instagram.com/skyl_48/)
+[![Portfolio](https://img.shields.io/badge/zahwan--portfolio.vercel.app-0B0B0D?style=flat-square&logo=vercel&logoColor=C8102E)](https://zahwan-portfolio.vercel.app/)
